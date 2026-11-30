@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff7f2">
+    <meta name="description" content="통통 튀는 공으로 알록달록한 블록을 깨는 귀여운 벽돌깨기 게임">
+    <title>말랑말랑 블록팡!</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="말랑말랑 블록팡 홈">
+          <span class="brand-mark" aria-hidden="true">✿</span>
+          <span>말랑말랑 <strong>블록팡!</strong></span>
+        </a>
+        <div class="top-note"><span class="sparkle" aria-hidden="true">✦</span> 오늘도 포근한 한 판!</div>
+      </header>
+
+      <section class="game-shell" aria-label="벽돌깨기 게임">
+        <div class="game-heading">
+          <div>
+            <p class="eyebrow">COZY ARCADE · NO. 01</p>
+            <h1>구름 마을 블록 깨기 <span aria-hidden="true">☁️</span></h1>
+            <p class="subtitle">공을 놓치지 말고, 반짝이는 아이템을 모아봐!</p>
+          </div>
+          <div class="level-pill"><span class="level-dot"></span><span id="levelLabel">STAGE 1</span></div>
+        </div>
+
+        <div class="stats" aria-label="게임 정보">
+          <div class="stat-card">
+            <span class="stat-icon score-icon" aria-hidden="true">★</span>
+            <span class="stat-copy"><span class="stat-label">점수</span><strong id="scoreValue">00000</strong></span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon heart-icon" aria-hidden="true">♥</span>
+            <span class="stat-copy"><span class="stat-label">남은 기회</span><strong id="livesValue">♥ ♥ ♥</strong></span>
+          </div>
+          <div class="stat-card best-card">
+            <span class="stat-icon best-icon" aria-hidden="true">♛</span>
+            <span class="stat-copy"><span class="stat-label">최고 점수</span><strong id="bestValue">00000</strong></span>
+          </div>
+        </div>
+
+        <div class="game-frame">
+          <div class="game-toolbar">
+            <span class="live-label"><span class="live-dot"></span> CLOUDY ARCADE</span>
+            <button class="sound-button" id="pauseButton" type="button" aria-label="게임 일시정지">Ⅱ <span>일시정지</span></button>
+          </div>
+          <div class="stage" id="stage">
+            <canvas id="gameCanvas" width="800" height="520" aria-label="벽돌깨기 게임 화면"></canvas>
+            <div class="game-overlay" id="gameOverlay">
+              <div class="overlay-card">
+                <div class="overlay-mascot" id="overlayMascot" aria-hidden="true">🐱</div>
+                <p class="overlay-kicker" id="overlayKicker">구름 마을에 온 걸 환영해!</p>
+                <h2 id="overlayTitle">블록팡 준비 완료!</h2>
+                <p class="overlay-copy" id="overlayCopy">공을 튕겨 알록달록 블록을 모두 깨보자.</p>
+                <button class="play-button" id="playButton" type="button">게임 시작 <span aria-hidden="true">→</span></button>
+                <p class="overlay-hint">마우스 · 터치 · ← → 방향키</p>
+              </div>
+            </div>
+          </div>
+          <div class="game-footer">
+            <span><kbd>←</kbd> <kbd>→</kbd> 패들 이동</span>
+            <span class="footer-divider" aria-hidden="true">·</span>
+            <span><kbd>Space</kbd> 시작 / 일시정지</span>
+            <span class="footer-tip"><span aria-hidden="true">🍓</span> 아이템을 잡아봐!</span>
+          </div>
+        </div>
+
+        <section class="item-guide" aria-labelledby="itemTitle">
+          <div class="guide-heading">
+            <div>
+              <p class="eyebrow">LUCKY DROPS</p>
+              <h2 id="itemTitle">블록 속 깜짝 선물</h2>
+            </div>
+            <span class="guide-caption">블록을 깨면 가끔 톡! 하고 떨어져요</span>
+          </div>
+          <div class="items">
+            <div class="item"><span class="item-bubble bubble-pink">♥</span><span><strong>하트</strong><small>기회 +1</small></span></div>
+            <div class="item"><span class="item-bubble bubble-yellow">↔</span><span><strong>말랑 패들</strong><small>패들이 길어져요</small></span></div>
+            <div class="item"><span class="item-bubble bubble-blue">❄</span><span><strong>눈꽃</strong><small>공이 느려져요</small></span></div>
+            <div class="item"><span class="item-bubble bubble-purple">✦</span><span><strong>별가루</strong><small>공이 두 배!</small></span></div>
+          </div>
+        </section>
+      </section>
+
+      <footer class="page-footer">구름 위에서 만나요 <span aria-hidden="true">♡</span></footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,630 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Gowun+Dodum&display=swap");
+
+:root {
+  color-scheme: light;
+  --ink: #554b58;
+  --muted: #9a8f9b;
+  --pink: #f27b9b;
+  --pink-dark: #df6688;
+  --cream: #fff7f2;
+  --line: #f2e7e2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 9% 12%, rgba(255, 215, 215, .34), transparent 25rem),
+    radial-gradient(ellipse at 91% 76%, rgba(216, 226, 255, .43), transparent 29rem),
+    #fffaf7;
+  font-family: "DM Sans", "Gowun Dodum", sans-serif;
+}
+
+button {
+  font: inherit;
+}
+
+.page {
+  width: min(100% - 40px, 840px);
+  margin: 0 auto;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 21px 0 16px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.brand strong {
+  color: var(--pink-dark);
+}
+
+.brand-mark {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  place-items: center;
+  border-radius: 11px;
+  color: #fff;
+  background: #f28aa5;
+  font-size: 19px;
+  box-shadow: 0 4px 10px rgba(229, 119, 149, .2);
+}
+
+.top-note {
+  color: #a59aa2;
+  font-size: 12px;
+}
+
+.sparkle {
+  margin-right: 4px;
+  color: #f4ba61;
+}
+
+.game-shell {
+  padding: 27px 31px 25px;
+  border: 1px solid rgba(242, 231, 226, .9);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, .84);
+  box-shadow: 0 18px 55px rgba(127, 93, 93, .09), 0 2px 6px rgba(127, 93, 93, .035);
+}
+
+.game-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 19px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #c0a9ad;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .19em;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+.game-heading h1 {
+  margin-bottom: 6px;
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: clamp(21px, 4vw, 27px);
+  font-weight: 700;
+  letter-spacing: -.045em;
+}
+
+.game-heading h1 span {
+  font-size: .79em;
+}
+
+.subtitle {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: 12px;
+}
+
+.level-pill {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid #f4e8e4;
+  border-radius: 999px;
+  color: #9d7c83;
+  background: #fffaf9;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .09em;
+}
+
+.level-dot,
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f49aab;
+  box-shadow: 0 0 0 3px rgba(244, 154, 171, .16);
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.stat-card {
+  display: flex;
+  min-height: 62px;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 13px;
+  border: 1px solid #f3eae6;
+  border-radius: 14px;
+  background: #fffdfc;
+}
+
+.stat-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  place-items: center;
+  border-radius: 12px;
+  font-size: 17px;
+}
+
+.score-icon {
+  color: #e6a644;
+  background: #fff5df;
+}
+
+.heart-icon {
+  color: #ec829a;
+  background: #fff0f3;
+}
+
+.best-icon {
+  color: #9c8ac7;
+  background: #f3f0ff;
+}
+
+.stat-copy {
+  display: grid;
+  gap: 2px;
+}
+
+.stat-label {
+  color: #a99da3;
+  font-size: 10px;
+}
+
+.stat-copy strong {
+  color: #685b64;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .035em;
+}
+
+.game-frame {
+  overflow: hidden;
+  border: 1px solid #f1e7e5;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 7px 17px rgba(132, 103, 105, .055);
+}
+
+.game-toolbar {
+  display: flex;
+  height: 39px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 13px;
+  border-bottom: 1px solid #f5eeeb;
+  background: #fffdfc;
+}
+
+.live-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ad9ca2;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+
+.live-dot {
+  width: 6px;
+  height: 6px;
+  background: #88cbaa;
+  box-shadow: 0 0 0 3px rgba(136, 203, 170, .15);
+}
+
+.sound-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  border: 0;
+  border-radius: 7px;
+  color: #aa9da4;
+  background: transparent;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.sound-button:hover {
+  color: #786672;
+  background: #fff3f3;
+}
+
+.sound-button span {
+  font-size: 10px;
+}
+
+.stage {
+  position: relative;
+  overflow: hidden;
+  background: #fff8f6;
+  touch-action: none;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 20 / 13;
+}
+
+.game-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(255, 248, 246, .37);
+  backdrop-filter: blur(3px);
+  transition: opacity .2s ease, visibility .2s ease;
+}
+
+.game-overlay.is-hidden {
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.overlay-card {
+  width: min(100%, 300px);
+  padding: 17px 20px 15px;
+  border: 1px solid rgba(255, 255, 255, .95);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, .93);
+  box-shadow: 0 12px 35px rgba(143, 111, 121, .14);
+  text-align: center;
+}
+
+.overlay-mascot {
+  display: grid;
+  width: 49px;
+  height: 49px;
+  place-items: center;
+  margin: 0 auto 8px;
+  border-radius: 17px;
+  background: #fff0f1;
+  font-size: 28px;
+}
+
+.overlay-kicker {
+  margin-bottom: 5px;
+  color: #d2919e;
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: 11px;
+}
+
+.overlay-card h2 {
+  margin-bottom: 5px;
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: 19px;
+  letter-spacing: -.04em;
+}
+
+.overlay-copy {
+  margin-bottom: 12px;
+  color: #9b8e96;
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: 11px;
+}
+
+.play-button {
+  display: inline-flex;
+  min-width: 144px;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 10px 17px;
+  border: 0;
+  border-radius: 11px;
+  color: #fff;
+  background: linear-gradient(135deg, #f398ad, #ed789b);
+  box-shadow: 0 5px 12px rgba(224, 110, 142, .25);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.play-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 7px 16px rgba(224, 110, 142, .32);
+}
+
+.play-button:active {
+  transform: translateY(1px);
+}
+
+.overlay-hint {
+  margin: 10px 0 0;
+  color: #b6aab0;
+  font-size: 9px;
+}
+
+.game-footer {
+  display: flex;
+  min-height: 39px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  color: #a3979f;
+  font-size: 9px;
+}
+
+kbd {
+  padding: 2px 5px;
+  border: 1px solid #eee4e1;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  color: #9b8790;
+  background: #fff;
+  font-family: inherit;
+  font-size: 8px;
+}
+
+.footer-tip {
+  margin-left: auto;
+  color: #bb8d7b;
+}
+
+.footer-tip span {
+  margin-right: 3px;
+}
+
+.item-guide {
+  margin-top: 22px;
+  padding: 0 3px;
+}
+
+.guide-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.guide-heading .eyebrow {
+  margin-bottom: 4px;
+}
+
+.guide-heading h2 {
+  margin-bottom: 0;
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: 17px;
+  letter-spacing: -.04em;
+}
+
+.guide-caption {
+  padding-bottom: 2px;
+  color: #aa9ca2;
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: 10px;
+}
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.item {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+  padding: 9px;
+  border: 1px solid #f2eae7;
+  border-radius: 12px;
+  background: #fffdfc;
+}
+
+.item-bubble {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  flex: 0 0 31px;
+  place-items: center;
+  border-radius: 11px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.bubble-pink {
+  color: #e97c98;
+  background: #fff0f3;
+}
+
+.bubble-yellow {
+  color: #d9a342;
+  background: #fff7df;
+}
+
+.bubble-blue {
+  color: #7ab9d4;
+  background: #eaf8ff;
+}
+
+.bubble-purple {
+  color: #9a83c5;
+  background: #f3efff;
+}
+
+.item strong,
+.item small {
+  display: block;
+  white-space: nowrap;
+}
+
+.item strong {
+  margin-bottom: 2px;
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: 10px;
+}
+
+.item small {
+  color: #aa9ea3;
+  font-size: 8px;
+}
+
+.page-footer {
+  padding: 17px 0 24px;
+  color: #b9aeb2;
+  font-family: "Gowun Dodum", sans-serif;
+  font-size: 10px;
+  text-align: center;
+}
+
+.page-footer span {
+  color: #ed91a7;
+}
+
+@media (max-width: 620px) {
+  .page {
+    width: min(100% - 24px, 840px);
+  }
+
+  .topbar {
+    padding-top: 14px;
+  }
+
+  .top-note {
+    font-size: 10px;
+  }
+
+  .game-shell {
+    padding: 19px 14px 18px;
+    border-radius: 19px;
+  }
+
+  .game-heading {
+    align-items: start;
+    gap: 8px;
+  }
+
+  .level-pill {
+    margin-top: 2px;
+    padding: 8px 9px;
+    font-size: 8px;
+  }
+
+  .stat-card {
+    min-height: 55px;
+    gap: 6px;
+    padding: 7px;
+  }
+
+  .stat-icon {
+    width: 27px;
+    height: 27px;
+    flex-basis: 27px;
+    border-radius: 9px;
+    font-size: 14px;
+  }
+
+  .stat-label {
+    font-size: 9px;
+  }
+
+  .stat-copy strong {
+    font-size: 12px;
+  }
+
+  .game-footer {
+    gap: 5px;
+    padding: 0 7px;
+    font-size: 8px;
+  }
+
+  .footer-tip {
+    font-size: 8px;
+  }
+
+  .items {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .guide-heading {
+    align-items: start;
+  }
+
+  .guide-caption {
+    max-width: 145px;
+    padding-top: 7px;
+    text-align: right;
+  }
+}
+
+@media (max-width: 380px) {
+  .page {
+    width: calc(100% - 16px);
+  }
+
+  .game-shell {
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+  .stat-card {
+    gap: 4px;
+    padding: 6px 5px;
+  }
+
+  .stat-icon {
+    width: 23px;
+    height: 23px;
+    flex-basis: 23px;
+    font-size: 12px;
+  }
+
+  .stat-copy strong {
+    font-size: 11px;
+  }
+
+  .footer-divider,
+  .game-footer span:nth-of-type(3) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
